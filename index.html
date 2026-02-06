@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto de Finanças</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <main>
+
+    <!-- SELETOR DE MÊS E ANO -->
+    <div class="monthSelector">
+      <label for="month" class="sr-only">Mês</label>
+      <select id="month"></select>
+
+      <label for="year" class="sr-only">Ano</label>
+      <select id="year"></select>
+    </div>
+
+    <!-- RESUMO -->
+    <div class="resume">
+      <div>Entradas: R$ <span class="incomes">0.00</span></div>
+      <div>Saídas: R$ <span class="expenses">0.00</span></div>
+      <div>Total: R$ <span class="total">0.00</span></div>
+    </div>
+
+    <!-- NOVO ITEM -->
+    <div class="newItem">
+
+      <div class="divDesc">
+        <label for="desc">Descrição</label>
+        <input type="text" id="desc" placeholder="Ex: Salário">
+      </div>
+
+      <div class="divAmount">
+        <label for="amount">Valor</label>
+        <input type="number" id="amount" step="0.01" placeholder="0.00">
+      </div>
+
+      <div class="divType">
+        <label for="type">Tipo</label>
+        <select id="type">
+          <option value="Entrada">Entrada</option>
+          <option value="Saída">Saída</option>
+        </select>
+      </div>
+
+      <button id="btnNew">Incluir</button>
+    </div>
+
+    <!-- TABELA -->
+    <div class="divTable">
+      <table>
+        <thead>
+          <tr>
+            <th>Descrição</th>
+            <th>Valor</th>
+            <th>Tipo</th>
+            <th>Ação</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
